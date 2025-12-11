@@ -11,9 +11,5 @@ public class Participant {
     
     public String getName() { return name; }
     public String getRole() { return role; }
-    
-    @Override
-    public String toString() {
-        return name + " (" + role + ")";
-    }
+
 }

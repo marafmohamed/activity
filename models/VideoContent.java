@@ -9,18 +9,7 @@ public class VideoContent extends Content {
         this.resolution = resolution;
         this.fps = fps;
     }
-    
-    public String getResolution() { return resolution; }
-    public int getFps() { return fps; }
-    
-    @Override
-    public String getType() { return "VIDEO"; }
-    
-    @Override
-    public String getSpecificInfo() {
-        return "Resolution: " + resolution + ", FPS: " + fps;
-    }
-    
+    public String getResolution() { return resolution; }    
     @Override
     public VideoContent clone() {
         return (VideoContent) super.clone();

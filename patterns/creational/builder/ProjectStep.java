@@ -19,24 +19,4 @@ public class ProjectStep {
         this.relatedContents = new ArrayList<>();
         this.tools = new ArrayList<>();
     }
-    
-    public void addParticipant(Participant participant) {
-        assignedParticipants.add(participant);
-    }
-    
-    public void addContent(Content content) {
-        relatedContents.add(content);
-    }
-    
-    public void addTool(String tool) {
-        tools.add(tool);
-    }
-    
-    public String getName() { return name; }
-    public String getDescription() { return description; }
-    
-    @Override
-    public String toString() {
-        return name + " - " + description;
-    }
 }

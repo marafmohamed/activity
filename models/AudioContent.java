@@ -12,17 +12,5 @@ public class AudioContent extends Content {
     
     public String getFormat() { return format; }
     public int getBitrate() { return bitrate; }
-    
-    @Override
-    public String getType() { return "AUDIO"; }
-    
-    @Override
-    public String getSpecificInfo() {
-        return "Format: " + format + ", Bitrate: " + bitrate + "kbps";
     }
-    
-    @Override
-    public AudioContent clone() {
-        return (AudioContent) super.clone();
-    }
-}
+  

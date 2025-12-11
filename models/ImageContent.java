@@ -12,9 +12,7 @@ public class ImageContent extends Content {
     
     public int getWidth() { return width; }
     public int getHeight() { return height; }
-    
-    @Override
-    public String getType() { return "IMAGE"; }
+
     
     @Override
     public String getSpecificInfo() {

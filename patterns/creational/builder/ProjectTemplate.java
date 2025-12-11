@@ -4,8 +4,8 @@ import models.Participant;
 
 public class ProjectTemplate {
     
-    public static Project.Builder createDocumentaryTemplate(String name) {
-        Project.Builder builder = new Project.Builder(name, "Documentary");
+    public static Builder createDocumentaryTemplate(String name) {
+        Builder builder = new Project.Builder(name, "Documentary");
         
         builder.addStep(new ProjectStep("Research", "Gather information"))
                .addStep(new ProjectStep("Filming", "Capture footage"))
@@ -19,8 +19,8 @@ public class ProjectTemplate {
         return builder;
     }
     
-    public static Project.Builder createMusicVideoTemplate(String name) {
-        Project.Builder builder = new Project.Builder(name, "Music Video");
+    public static Builder createMusicVideoTemplate(String name) {
+        Builder builder = new Project.Builder(name, "Music Video");
         
         builder.addStep(new ProjectStep("Pre-Production", "Planning"))
                .addStep(new ProjectStep("Shooting", "Film scenes"))
@@ -35,8 +35,8 @@ public class ProjectTemplate {
         return builder;
     }
     
-    public static Project.Builder createPodcastTemplate(String name) {
-        Project.Builder builder = new Project.Builder(name, "Podcast");
+    public static Builder createPodcastTemplate(String name) {
+        Builder builder = new Project.Builder(name, "Podcast");
         
         builder.addStep(new ProjectStep("Planning", "Define topics"))
                .addStep(new ProjectStep("Recording", "Record episode"))
