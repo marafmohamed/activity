@@ -1,3 +1,5 @@
+package models;
+
 public class Participant {
     private String name;
     private String role;
